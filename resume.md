@@ -1,14 +1,14 @@
 ---
 title: Resume Alexander Verbeek
 layout: resume
-date: 2025-02-18
+date: 2026-07-26
 ---
 
 # Alexander "Sander" Verbeek, Game Developer
 
 <img src="{{ site.url }}/assets/images/portrait.jpg" style="float: right; width: 200px; height: 200px; margin: 0em 0em 2em 2em;" alt="portrait" />
 
-Coder with a passion for video games. Making games since 2012.
+Programmer / Software Engineer, with a passion for video games. Making games since 2012.
 
 Year of Birth: 1989  
 Citizenship: The Netherlands  
@@ -27,12 +27,12 @@ Phone: +46 76 004 39 54
 * **[iO](https://store.steampowered.com/app/324070/iO/)** Physics Puzzle Platformer. Published by Gamious. My very first professionally released game.
 
 ### Strengths and Weaknesses
-* Jack-of-many-trades code-wise. Adaptable
+* Jack-of-many-trades code-wise. Experience with many paradigms and technologies. Adaptable
 * Persistent, focused problem solver
 * Able to perform under pressure
 * Deliberate and thorough
-* Ability to focus and deep dive an issue or topic helps solve complex problems, though I need to avoid tunnelvision.
-* Sometimes struggling with ambiguously defined goals, tasks or expectations.
+* Ability to focus and deep dive an issue or topic helps solve complex problems.
+* Desires clearly defined goals, tasks or expectations. Will work to design or request specific requirements.
 
 ### Interests
 I like to experiment to learn new techniques, technologies or skills, though finding time to do so can often be difficult when there are so many fun video games to play and books to read. Other hobbies include reading Fantasy and Science-Fiction novels, and pen & paper roleplaying games.
