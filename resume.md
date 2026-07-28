@@ -107,4 +107,5 @@ Little Chicken, Amsterdam 2012
 Blewscreen, Tilburg 2010
 
 #### Education
-HBO-ICT + Game Design and Technology at Fontys Eindhoven (Bachelor of Science) 
+
+HBO Bachelor HBO-ICT major + Game Design and Technology minor at Fontys University of Applied Sciences in Eindhoven
