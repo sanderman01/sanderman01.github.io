@@ -1,7 +1,7 @@
 ---
 title: Resume Alexander Verbeek
 layout: resume
-date: 2026-07-26
+date: 2026-07-28
 ---
 
 # Alexander "Sander" Verbeek, Game Developer
@@ -64,7 +64,7 @@ Steam, Xbox, PSN, PlayFab, Twitch, etc.
 ### Employment History
 #### Senior Gameplay Programmer at 10 Chambers, 2021 - 2026
 
-Designed and implemented various game systems for Co-Op FPS games GTFO and Den of Wolves, and other duties like backend, tooling, performance profiling, optimization, diagnosing crashdumps etc. During my time here I also worked on the Core Tech, Player Journey, and Backend teams.
+Designed and implemented various game systems for Co-Op FPS games GTFO and Den of Wolves, and other duties like backend, tooling, performance profiling, optimization, diagnosing crashdumps etc. During my time here I also worked on the Core Tech, Player Journey, and Backend teams. Den of Wolves was initially intended to be a live service game (eg. Destiny) and architected with those constraints in mind.
 Notable work:
 
 ##### Den of Wolves Structure
