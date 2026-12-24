@@ -66,6 +66,7 @@ I like to experiment to learn new techniques, technologies or skills, though fin
 ### Agentic Engineering
 
 * **Development with AI agents:** code, assets, tooling and workflows, with Claude, Hermes and various other LLMs
+* **Agent-friendly Bevy engine:** MCP tools I added let AI agents build, run, inspect and control my game
 * **[Topography](https://github.com/sanderman01/topography):** terrain generator for my game, with diffusion models trained on real elevation data
 * **odd-ossicle:** tool that lets AI agents listen to audio clips, to help with work on game audio
 
