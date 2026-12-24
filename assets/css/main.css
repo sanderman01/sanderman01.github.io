@@ -231,6 +231,7 @@ code, pre { font-family: var(--mono); font-size: 0.9em; }
 .contact dt { color: var(--muted); font-size: 0.95rem; line-height: 1.3; }
 .contact dd { margin: 0; }
 .resume .prose > h2 { margin-top: 1.5em; padding-top: 0.6em; border-top: 1px solid var(--line); }
+.resume .prose > p:has(+ ul) { margin-bottom: 0.5em; }
 
 /* 404 */
 .lost-page { padding-block: 5rem; text-align: center; }
@@ -300,7 +301,7 @@ code, pre { font-family: var(--mono); font-size: 0.9em; }
   .resume-header img { width: 30mm; }
   .contact dt { font-size: 8.5pt; }
   .resume .prose { margin-top: 1rem; }
-  .resume .prose > h2 { margin-top: 1.2em; }
+  .resume .prose > h2 { margin-top: 0.9em; }
   .prose > :is(h3, h4) { margin-top: 1em; }
   .prose li { margin-block: 0.1em; break-inside: avoid; }
 }
