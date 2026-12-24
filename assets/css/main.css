@@ -286,7 +286,7 @@ code, pre { font-family: var(--mono); font-size: 0.9em; }
 
 @media print {
   :root { color-scheme: light !important; --paper: #fff; --raised: #fff; --ink: #1c1c1c; --muted: #555; --accent: #1c1c1c; }
-  @page { size: A4; margin: 14mm 15mm; }
+  @page { size: A4; margin: 12mm 15mm; }
   body { display: block; font-size: 9.5pt; line-height: 1.4; }
   .site-header, .site-footer, .pager, .skip, .play { display: none !important; }
   .article, .wide { width: 100%; }
@@ -299,6 +299,7 @@ code, pre { font-family: var(--mono); font-size: 0.9em; }
   h2, h3, h4 { break-after: avoid; }
   .lead { font-size: 11pt; }
   .resume-header img { width: 30mm; }
+  .contact { gap: 0.3rem 1.5rem; margin-top: 1rem; }
   .contact dt { font-size: 8.5pt; }
   .resume .prose { margin-top: 1rem; }
   .resume .prose > h2 { margin-top: 0.9em; }
