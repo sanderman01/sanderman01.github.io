@@ -1,0 +1,19 @@
+content/resume.md
+  s_4775824f840c8e::t_bc1da98dd710ea 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4119b179d3369d646011afaedeaad4f1746fcb35",
+  "prompts": {},
+  "sessions": {
+    "s_4775824f840c8e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "908233ed-e6f1-45b4-9171-ff9d1af9af11",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Alexander Verbeek <sanderman@gmail.com>"
+    }
+  }
+}
