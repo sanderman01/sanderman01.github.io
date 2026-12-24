@@ -46,19 +46,19 @@ I like to experiment to learn new techniques, technologies or skills, though fin
 
 * C# (expert)
 * C++ (proficient)
-* Cg\HLSL shaders, Shader Graph (proficient)
 * Rust, Python, Java, Haskell, SQL, etc. (prior experience)
 
 ### Game Engines
 
 * Unity3D (expert)
-* Unreal Engine, Godot, Bevy (prior experience)
+* **Bevy** (current engine, building my own game in Rust)
+* Unreal Engine, Godot (prior experience)
 
 ### Domain Experience
 
 * **Game AI:** pathfinding, object avoidance, behaviour trees, flocking
 * **Editor tools and procedural generation:** meshes, terrain, fractal noise, splines
-* **Graphics:** vertex, geometry, fragment and compute shaders, post-processing, ray marching
+* **Graphics:** shaders, shader graphs, and rendering techniques such as post-processing, ray marching and GPU compute
 * **Platform services:** Steam, Xbox, PSN, PlayFab, Twitch
 * **Technical writing:** documentation, code and asset guidelines, proposals
 
