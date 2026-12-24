@@ -1,0 +1,20 @@
+make-resume-pdf.sh
+  s_4775824f840c8e::t_f6262c29e029f5 25-28
+  s_4775824f840c8e::t_406e54a6f4c9c9 1-24,29-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f64c61804b1dbb5f75bde10d43500c1802b741fc",
+  "prompts": {},
+  "sessions": {
+    "s_4775824f840c8e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "908233ed-e6f1-45b4-9171-ff9d1af9af11",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Alexander Verbeek <sanderman@gmail.com>"
+    }
+  }
+}
