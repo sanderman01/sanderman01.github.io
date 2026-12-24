@@ -46,7 +46,8 @@ I like to experiment to learn new techniques, technologies or skills, though fin
 
 * C# (expert)
 * C++ (proficient)
-* Rust, Python, Java, Haskell, SQL, etc. (prior experience)
+* Rust (proficient)
+* Python, Java, Haskell, SQL, etc. (prior experience)
 
 ### Game Engines
 
