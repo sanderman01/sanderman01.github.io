@@ -287,7 +287,7 @@ code, pre { font-family: var(--mono); font-size: 0.9em; }
 @media print {
   :root { color-scheme: light !important; --paper: #fff; --raised: #fff; --ink: #1c1c1c; --muted: #555; --accent: #1c1c1c; }
   @page { size: A4; margin: 12mm 15mm; }
-  body { display: block; font-size: 9.5pt; line-height: 1.4; }
+  body { display: block; font-size: 9.5pt; line-height: 1.35; }
   .site-header, .site-footer, .pager, .skip, .play { display: none !important; }
   .article, .wide { width: 100%; }
   .article-header, .resume-header { margin-top: 0; }
@@ -306,4 +306,5 @@ code, pre { font-family: var(--mono); font-size: 0.9em; }
   .resume .prose > h2 { margin-top: 0.9em; }
   .prose > :is(h3, h4) { margin-top: 1em; }
   .prose li { margin-block: 0.1em; break-inside: avoid; }
+  .resume .prose ul { break-inside: avoid; }
 }
