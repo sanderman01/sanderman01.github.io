@@ -23,6 +23,10 @@ contact:
     url: mailto:sanderman@gmail.com
 ---
 
+## Profile
+
+Gameplay and systems programmer with more than ten years in the games industry, from an indie release to console ports and co-op shooters. Expert in Unity and C#, with a focus on performance, networking and tools. A persistent and thorough problem solver who adapts quickly to new technology.
+
 ## Notable Projects
 
 * **[Den of Wolves](https://www.denofwolves.com/en)** Co-Op Heist FPS (10 Chambers)
@@ -31,15 +35,6 @@ contact:
 * **[Escapists 2](https://www.youtube.com/watch?v=qMj-bAyHqq4)** Escape RPG port to iOS, Android (Codeglue)
 * **[SpeedRunners](https://www.youtube.com/watch?v=BDGzN0fRQI0)** Racing Platformer port to XBoxOne, Fuze (DoubleDutch Games)
 * **[iO](https://store.steampowered.com/app/324070/iO/)** Physics Puzzle Platformer. Published by Gamious. My very first professionally released game.
-
-## Strengths and Weaknesses
-
-* Jack-of-many-trades code-wise. Experience with many paradigms and technologies. Adaptable
-* Persistent, focused problem solver
-* Able to perform under pressure
-* Deliberate and thorough
-* Ability to focus and deep dive an issue or topic helps solve complex problems.
-* Desires clearly defined goals, tasks or expectations. Will work to design or request specific requirements.
 
 ## Interests
 
@@ -61,16 +56,11 @@ I like to experiment to learn new techniques, technologies or skills, though fin
 
 ### Domain Experience
 
-* Gameplay Systems: interactions, stamina, gun behaviours and recoil, networking, etc.
-* Game AI: Pathfinding and object avoidance, (see e.g. Flyers in GTFO) behaviour trees, flocking, etc.
-* Destruction Systems: Applying physics forces on hit or collision, swapping out entities and other effects on trigger.
-* UI design and implementation
-* Editors and procedural generation: mesh topology, terrain, fractal noise, splines, scene optimization tools, etc.
-* 3D Dot plots and 2D heatmap visualizations of playtest data for analysis e.g: Which areas in the scene do players frequent? Where do players or npcs get downed frequently?
-* Graphics: vertex, fragment, geometry and compute shaders, post processing effects, ray marching, etc.
-* Runtime profiling for performance and memory usage, and custom tools for capturing profiling data at the right moments and plotting/visualizing to gain insights.
-* Backend services communication and integrating with systems such as Steam, Xbox, PSN, PlayFab, Twitch, etc.
-* Tech Writing: Documentation, code guidelines, asset production guidelines, proposals, diagrams.
+* **Game AI:** pathfinding, object avoidance, behaviour trees, flocking
+* **Editor tools and procedural generation:** meshes, terrain, fractal noise, splines
+* **Graphics:** vertex, geometry, fragment and compute shaders, post-processing, ray marching
+* **Platform services:** Steam, Xbox, PSN, PlayFab, Twitch
+* **Technical writing:** documentation, code and asset guidelines, proposals
 
 ## Employment History
 
