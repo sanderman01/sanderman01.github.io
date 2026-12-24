@@ -1,0 +1,19 @@
+assets/css/main.css
+  s_4775824f840c8e::t_f829cb0b402a65 234,304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1378b658b546e20cfef556dc354973b800bf29ca",
+  "prompts": {},
+  "sessions": {
+    "s_4775824f840c8e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "908233ed-e6f1-45b4-9171-ff9d1af9af11",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Alexander Verbeek <sanderman@gmail.com>"
+    }
+  }
+}
