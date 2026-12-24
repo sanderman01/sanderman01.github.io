@@ -2,7 +2,7 @@
 title: Resume
 description: Resume of Alexander "Sander" Verbeek, game developer and software engineer. C#, C++, Unity and Unreal Engine.
 layout: resume
-date: 2026-07-28
+date: 2026-12-24
 aliases: [/resume.html]
 heading: Alexander "Sander" Verbeek, Game Developer
 lead: Programmer / Software Engineer, with a passion for video games. Making games since 2012.
@@ -76,56 +76,47 @@ I like to experiment to learn new techniques, technologies or skills, though fin
 
 ### Senior Gameplay Programmer at 10 Chambers, 2021 - 2026
 
-Designed and implemented various game systems for Co-Op FPS games GTFO and Den of Wolves, and other duties like backend, tooling, performance profiling, optimization, diagnosing crashdumps etc. During my time here I also worked on the Core Tech, Player Journey, and Backend teams. Den of Wolves was initially intended to be a live service game (eg. Destiny) and architected with those constraints in mind.
-Notable work:
+Designed and built gameplay systems in Unity and C# for the co-op shooters GTFO and Den of Wolves. Also worked on the Core Tech, Player Journey and Backend teams.
 
-#### Den of Wolves Structure
-
-Me and Stanislav Eremeev set up the Den of Wolves project during early pre-production, using Unity's Data Oriented Tech stack. (DOTS)
-Gameplay sim ran in ECS worlds, with client world handling local sim and presentation, and authoritative server world handling important stuff. Using ECS worlds allowed us to easily run both server and client worlds within the same Unity Editor process to test client-server networking.
-ECS paradigm allowed us to enforce very strict isolation between client and server worlds state, which would otherwise be difficult to achieve in a traditional Object Oriented Unity GameObject paradigm.
-This also allowed us to take advantage of Unity's Jobs system and Burst compiler in many game systems.
-A side benefit: Quick level load in release builds. Loading entities from flat tabular data (a few memcpy ops) is much faster than deserialising GameObjects and their component objects.
-Unity's DOTS stack also created new difficulties.
-A lot of Unity systems and APIs were still traditional GameObject style and hard/expensive to access from within ECS or vice versa. Baking assets into Entity Scene format introduced extra complexity.
-I am of the opinion that DOTS ECS is good for the future of game development in Unity, but current transition era is problematic.
-
-#### Den of Wolves Destruction System
-
-Goal was to give tech artists tools to create destructible objects, and to allow various effects on trigger, such as object replacement with more detailed destroyed objects, and cheap primitive network syncing. To avoid load on dedicated servers, Destruction was to use custom sync rather than our standard NetEntity sync.
-Achieved with a client-only destruction sim approach. Client sim sends messages to server and other clients indicating destroyed objects. Server acts as message broker and bookkeeper. This partial syncing was fine as long as destruction did not significantly affect bullet hits, player collisions or health. Ironically it was later decided to pivot to Peer-to-Peer networking.
-
-#### GTFO Flyer pathfinding
-
-Goal was to enable free movement throughout the entire volume of the rooms of the complex.
-Achieved efficient pathfinding through volumes by dividing the level into multiple regular grids based on rooms, creating a sparse data structure. I used hierarchical pathfinding.Combined with clustering cells and bitpacking this allowed low memory usage, high data locality, and high performance. Each gridcell had a 4bit distance value, creating a distance field, to allow pathing for various size flyers.
+* **Architecture:** Set up the Den of Wolves project with one other programmer. Client-server architecture on Unity DOTS (ECS, Jobs, Burst), with strictly separated client and server worlds that can be tested together in one editor.
+* **AI and pathfinding:** Designed and built 3D pathfinding for flying enemies of various sizes in GTFO. Hierarchical A* over sparse grids with bit-packed distance fields, for high performance and low memory use.
+* **Tools and networking:** Created a destruction system that lets tech artists make their own destructible objects, with a lightweight custom network sync to limit load on dedicated servers.
+* **Gameplay:** Player stamina, weapon recoil, interactions, and boss abilities made together with the game designers.
+* **Performance and debugging:** Profiling, optimization and crash dump analysis. Built tools to record and visualize profiling and playtest data.
+* **Backend:** Integrated game services through gRPC and PlayFab, and logging for dedicated servers on Kubernetes.
 
 ### Programmer at Codeglue, Rotterdam, 2017 - 2021
 
-Various porting projects and in-house projects: Most challenging was Escapists2 to mobile as it required extensive networking changes and extreme optimization efforts.
-The Shadowrun port was another large project requiring extensive UI changes.
-Various other in-house ip projects and gamejams.
+Ported PC games to console and mobile as part of a team.
+
+* **Console porting:** Shadowrun Trilogy for Xbox, PlayStation and Switch. UI overhaul for gamepads, platform integration, optimization and certification requirements.
+* **Optimization and networking:** Escapists 2 for iOS and Android. Major memory and performance savings for older phones, offline LAN multiplayer and touch controls.
+* **Other work:** Castaway Paradise, Corpse Party: Blood Drive, Descenders, in-house games and game jams.
 
 ### Programmer at DoubleDutch Games, Hilversum, 2016
 
-Porting SpeedRunners to XboxOne and Fuze.
-Integrating platform systems such as: networking, matchmaking, application lifecycle management, cloud saves, achievements, voice chat, etc.
-Technical Requirements (TRC) implementation, testing and bugfixes.
+Ported SpeedRunners to Xbox One and Fuze.
+
+* **Platform integration:** Networking, matchmaking, voice chat, achievements, cloud saves, user management and application lifecycle.
+* **Certification:** Implemented and tested the technical requirements of the platform holders.
 
 ### Programmer at Righteous Games, Eindhoven, 2015
 
-Implementation and optimization of the Willem II Passage Occulus Rift VR sim and attached Arduino bike sensor system.
-Designing and implementing gameplay for various logic and spatial awareness puzzles for an in-house ip puzzle-detective exploration game prototype targeted to tablets.
+* **VR:** Built and optimized the Willem II Passage simulation for Oculus Rift, controlled by a bike with Arduino sensors.
+* **Gameplay:** Designed and built logic and spatial puzzles for a detective game prototype on tablets.
 
-### Indie. iO, 2012 - 2014
+### Independent Developer, iO, 2012 - 2014
 
-Collaboration with Gamious, Amsterdam. Developing level editing tools, UI, and other game systems. Drafting and implementing levels. Conceptualizing novel ways to combine existing game mechanics. Developing control schemes for gamepad and touchscreen. For PC, Mobile and Ouya.
+Co-created iO, a physics puzzle platformer for PC, mobile and Ouya, published by Gamious.
+
+* **Tools:** Built a level editor in Unity with procedural mesh generation, usable by non-programmers.
+* **Gameplay:** Game mechanics, level design, UI, and gamepad and touch controls.
 
 ### Internships
 
-Little Chicken, Amsterdam 2012  
-Blewscreen, Tilburg 2010
+* Little Chicken, Amsterdam, 2012
+* Blewscreen, Tilburg, 2010
 
-### Education
+## Education
 
-HBO Bachelor HBO-ICT major + Game Design and Technology minor at Fontys University of Applied Sciences in Eindhoven
+Bachelor in ICT (HBO-ICT), with a minor in Game Design and Technology. Fontys University of Applied Sciences, Eindhoven.
