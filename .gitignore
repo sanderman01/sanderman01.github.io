@@ -1,7 +1,13 @@
-### Jekyll ###
-_site
-.sass-cache
-.jekyll-metadata
-Gemfile.lock
-.vendor
+### Hugo ###
+/public/
+/resources/
+.hugo_build.lock
+
+### Private contact details and resume PDF ###
+/private/
+
+### Planning ###
+/PLAN.md
+/TASKS.md
+
 scratch/
