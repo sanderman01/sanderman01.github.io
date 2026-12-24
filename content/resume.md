@@ -38,7 +38,7 @@ Gameplay and systems programmer with more than ten years in the games industry, 
 
 ## Interests
 
-I like to experiment to learn new techniques, technologies or skills, though finding time to do so can often be difficult when there are so many fun video games to play and books to read. Other hobbies include reading Fantasy and Science-Fiction novels, and pen & paper roleplaying games.
+Learning new technologies, video games, fantasy and science fiction novels, and pen & paper roleplaying games.
 
 ## Skills and Experience
 
