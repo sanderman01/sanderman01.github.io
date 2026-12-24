@@ -1,0 +1,23 @@
+_posts/2026-10-20-focusing-fully-on-my-own-projects.md
+  s_2567b474bfc4fe::t_eace2af03080f0 28
+_posts/2026-08-12-space-background-shader-in-unreal-engine.md
+  s_2567b474bfc4fe::t_eace2af03080f0 11,31
+_posts/2026-05-23-solar-system-simulation-with-unreal-massentity.md
+  s_2567b474bfc4fe::t_eace2af03080f0 27-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c8125d6404f314ca30ea8e2136588a5e21acef00",
+  "prompts": {},
+  "sessions": {
+    "s_2567b474bfc4fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2a228d27-6a5e-4ba2-aacc-68b3993c1a0e",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Alexander Verbeek <sanderman@gmail.com>"
+    }
+  }
+}
