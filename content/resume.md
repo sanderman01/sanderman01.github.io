@@ -58,7 +58,7 @@ I like to experiment to learn new techniques, technologies or skills, though fin
 
 * **Game AI:** pathfinding, object avoidance, behaviour trees, flocking
 * **Editor tools and procedural generation:** meshes, terrain, fractal noise, splines
-* **Graphics:** shaders, shader graphs, and rendering techniques such as post-processing, ray marching and GPU compute
+* **Graphics:** shaders, shader graphs, post-processing, ray marching and other rendering techniques
 * **Platform services:** Steam, Xbox, PSN, PlayFab, Twitch
 * **Technical writing:** documentation, code and asset guidelines, proposals
 
