@@ -1,0 +1,17 @@
+{{ define "main" }}
+<article class="article">
+  <header class="article-header">
+    <h1>{{ .Title }}</h1>
+    <p class="meta">{{ .Description }} · {{ .Params.studio }}</p>
+  </header>
+  {{ with .Params.youtube }}{{ partial "video.html" (dict "youtube" . "title" $.Title "eager" true) }}{{ end }}
+  <div class="prose">
+    {{ .Content }}
+  </div>
+  {{ $pages := .CurrentSection.RegularPages.ByWeight }}
+  <nav class="pager" aria-label="More games">
+    {{ with $pages.Next . }}<a rel="prev" href="{{ .RelPermalink }}"><span>Previous</span>{{ .LinkTitle }}</a>{{ end }}
+    {{ with $pages.Prev . }}<a rel="next" href="{{ .RelPermalink }}"><span>Next</span>{{ .LinkTitle }}</a>{{ end }}
+  </nav>
+</article>
+{{ end }}

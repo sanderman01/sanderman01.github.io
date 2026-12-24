@@ -1,0 +1,17 @@
+{{ define "main" }}
+<article class="article">
+  <header class="article-header">
+    <h1>{{ .Title }}</h1>
+    {{ if not .Date.IsZero }}<p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></p>{{ end }}
+  </header>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+  {{ if eq .Section "blog" }}
+  <nav class="pager" aria-label="More posts">
+    {{ with .PrevInSection }}<a rel="prev" href="{{ .RelPermalink }}"><span>Older</span>{{ .LinkTitle }}</a>{{ end }}
+    {{ with .NextInSection }}<a rel="next" href="{{ .RelPermalink }}"><span>Newer</span>{{ .LinkTitle }}</a>{{ end }}
+  </nav>
+  {{ end }}
+</article>
+{{ end }}

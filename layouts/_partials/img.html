@@ -1,0 +1,29 @@
+{{- /*
+  Responsive WebP image from assets/.
+  Args: src, alt, sizes, eager (bool), crop (bool, 16:9).
+*/ -}}
+{{- $img := resources.Get .src -}}
+{{- if not $img }}{{ errorf "image not found: %s" .src }}{{ end -}}
+{{- $variants := slice -}}
+{{- $height := cond (.crop | default false) (int (div (mul $img.Width 9) 16)) $img.Height -}}
+{{- $maxWidth := $img.Width -}}
+{{- if and .crop (gt $height $img.Height) }}{{ $maxWidth = int (div (mul $img.Height 16) 9) }}{{ end -}}
+{{- range (slice 480 800 1200 1800) -}}
+  {{- if lt . $maxWidth -}}
+    {{- $variants = $variants | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- if lt $maxWidth 1800 }}{{ $variants = $variants | append $maxWidth }}{{ end -}}
+{{- $srcset := slice -}}
+{{- $last := "" -}}
+{{- $crop := .crop -}}
+{{- range $variants -}}
+  {{- if $crop -}}
+    {{- $last = $img.Fill (printf "%dx%d Center webp q80" . (int (div (mul . 9) 16))) -}}
+  {{- else -}}
+    {{- $last = $img.Resize (printf "%dx webp q80" .) -}}
+  {{- end -}}
+  {{- $srcset = $srcset | append (printf "%s %dw" $last.RelPermalink .) -}}
+{{- end -}}
+<img src="{{ $last.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="{{ .sizes | default "(min-width: 60rem) 56rem, 100vw" }}" width="{{ $last.Width }}" height="{{ $last.Height }}" alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+{{- /**/ -}}

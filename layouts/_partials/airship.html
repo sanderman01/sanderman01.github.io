@@ -1,0 +1,14 @@
+{{- /* Args: class, and optional x, y, width, height when nested in another SVG. */ -}}
+<svg class="airship {{ .class }}" viewBox="0 0 240 124" aria-hidden="true"{{ with .width }} x="{{ $.x | default 0 }}" y="{{ $.y | default 0 }}" width="{{ . }}" height="{{ $.height }}"{{ end }}>
+  <path class="a-fin" d="M40 24 5 6l-4 3 16 34zM40 68 5 86l-4-3 16-34z"/>
+  <path class="a-line" d="m100 96-10-16m34 16V80m24 16 10-16"/>
+  <path class="a-stripe" d="M8 46C40 6 180 2 232 46 180 90 40 86 8 46z"/>
+  <path class="a-canvas" d="M8 46C40 17 180 14 232 46 180 78 40 75 8 46z"/>
+  <path class="a-stripe" d="M8 46C40 29 180 27 232 46 180 65 40 63 8 46z"/>
+  <path class="a-canvas" d="M8 46c32-7 172-8 224 0-52 8-192 7-224 0z"/>
+  <path class="a-shade" d="M8 46c60 16 164 16 224 0C180 90 40 86 8 46z"/>
+  <path class="a-fin" d="M2 43h34l6 3-6 3H2z"/>
+  <path class="a-gondola" d="M94 95h62l-5 13q-2 5-7 5h-38q-5 0-7-5zM80 100h16v5H80z"/>
+  <path class="a-window" d="M106 99h8v6h-8zM119 99h8v6h-8zM132 99h8v6h-8z"/>
+  <ellipse class="a-prop" cx="79" cy="102.500" rx="2" ry="13"/>
+</svg>

@@ -1,0 +1,14 @@
+<footer class="site-footer">
+  <p>
+    <strong>{{ site.Title }}</strong><br>
+    <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+  </p>
+  <ul>
+    {{- range site.Params.links }}
+    <li><a href="{{ .url }}" rel="me">{{ .name }}</a></li>
+    {{- end }}
+    {{- with (site.GetPage "/blog").OutputFormats.Get "rss" }}
+    <li><a href="{{ .RelPermalink }}">RSS</a></li>
+    {{- end }}
+  </ul>
+</footer>

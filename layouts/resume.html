@@ -1,0 +1,29 @@
+{{ define "body-class" }}resume{{ end }}
+{{ define "main" }}
+{{- /* Private details are only read by make-resume-pdf.sh, never in normal builds. */ -}}
+{{- $private := dict -}}
+{{- if eq hugo.Environment "resume-pdf" -}}
+  {{- $private = os.ReadFile "private/contact.yaml" | transform.Unmarshal (dict "format" "yaml") | default dict -}}
+{{- end -}}
+<article class="article">
+  <header class="resume-header">
+    <div>
+      <h1>{{ .Params.heading }}</h1>
+      <p class="lead">{{ .Params.lead }}</p>
+      <dl class="contact">
+        {{- with $private.birth_year }}<div><dt>Year of birth</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{- range .Params.contact }}
+        <div><dt>{{ .label }}</dt><dd>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .value }}{{ with .url }}</a>{{ end }}</dd></div>
+        {{- end }}
+        {{- with $private.address }}<div><dt>Address</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{- with $private.phone }}<div><dt>Phone</dt><dd>{{ . }}</dd></div>{{ end }}
+      </dl>
+    </div>
+    {{ with resources.Get "images/portrait.jpg" }}{{ with .Process "webp q85" }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Portrait of Alexander Verbeek">{{ end }}{{ end }}
+  </header>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+  <p class="meta">Last updated <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></p>
+</article>
+{{ end }}

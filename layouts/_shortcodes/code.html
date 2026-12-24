@@ -1,0 +1,7 @@
+{{- /* Highlights a file from assets/code/. Usage: {{< code file="OrbitCamera.cs" lang="cs" >}} */ -}}
+{{- $path := printf "code/%s" (.Get "file") -}}
+{{- with resources.Get $path -}}
+  {{- transform.Highlight .Content ($.Get "lang") -}}
+{{- else -}}
+  {{- errorf "code file not found: %s" $path -}}
+{{- end -}}

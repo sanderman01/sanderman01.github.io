@@ -1,0 +1,48 @@
+{{ define "body-class" }}home{{ end }}
+{{ define "main" }}
+<section class="hero">
+  {{ partial "scene.html" . }}
+  <div class="hero-text">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    <p class="actions">
+      <a class="button" href="{{ (site.GetPage "/portfolio").RelPermalink }}">See the games</a>
+      <a class="button button-quiet" href="{{ (site.GetPage "/resume").RelPermalink }}">Read my resume</a>
+    </p>
+  </div>
+</section>
+
+<section class="wide">
+  <h2>Games I've worked on</h2>
+  <div class="cards">
+    {{- range (site.GetPage "/portfolio").RegularPages.ByWeight }}
+    {{ partial "game-card.html" . }}
+    {{- end }}
+  </div>
+</section>
+
+{{ $posts := (site.GetPage "/blog").RegularPages.ByDate.Reverse }}
+{{ $latest := index (where $posts "Params.tags" "intersect" (slice .Params.building.tag)) 0 }}
+{{ with .Params.building }}
+<section class="wide building">
+  <figure>{{ partial "img.html" (dict "src" .image "alt" .alt "sizes" "(min-width: 72rem) 70rem, 96vw") }}</figure>
+  <div class="building-text">
+    <h2>{{ .title }}</h2>
+    <div>
+      <p>{{ .text }}</p>
+      <p>Latest update: <a href="{{ $latest.RelPermalink }}">{{ $latest.LinkTitle }}</a></p>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<section class="wide">
+  <h2>Latest posts</h2>
+  <ul class="posts">
+    {{- range first 3 (where $posts "RelPermalink" "!=" $latest.RelPermalink) }}
+    {{ partial "post-row.html" (dict "page" . "format" "2 Jan 2006") }}
+    {{- end }}
+  </ul>
+  <p><a href="{{ (site.GetPage "/blog").RelPermalink }}">All posts</a></p>
+</section>
+{{ end }}

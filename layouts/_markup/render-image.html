@@ -1,0 +1,6 @@
+{{- /* Images from /assets/images/ become responsive and link to the original. */ -}}
+{{- $src := .Destination -}}
+{{- $path := strings.TrimPrefix "/assets/" (urls.PathUnescape $src) -}}
+{{- if .IsBlock }}<figure>{{ end -}}
+<a href="{{ $src | safeURL }}">{{ partial "img.html" (dict "src" $path "alt" .PlainText) }}</a>
+{{- if .IsBlock }}{{ with .Title }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>{{ end -}}

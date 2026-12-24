@@ -1,0 +1,2 @@
+{{- /* Usage: {{< video youtube="ID" title="..." >}} or {{< video vimeo="ID" title="..." >}} */ -}}
+{{- partial "video.html" (dict "youtube" (.Get "youtube") "vimeo" (.Get "vimeo") "title" (.Get "title" | default .Page.Title)) -}}

@@ -1,0 +1,73 @@
+baseURL = "https://sanderman01.github.io/"
+locale = "en"
+title = "Alexander Verbeek"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+description = "Game developer and software engineer, making games since 2012. Worked on GTFO, Den of Wolves and the Shadowrun Trilogy console ports."
+socialImage = "images/social.jpg"
+email = "sanderman@gmail.com"
+
+[[params.links]]
+name = "GitHub"
+url = "https://github.com/sanderman01"
+[[params.links]]
+name = "LinkedIn"
+url = "https://www.linkedin.com/in/averbeek/"
+[[params.links]]
+name = "Bluesky"
+url = "https://bsky.app/profile/averbeek.bsky.social"
+[[params.links]]
+name = "YouTube"
+url = "https://www.youtube.com/user/sanderman0"
+[[params.links]]
+name = "Twitch"
+url = "https://www.twitch.tv/sanderman0"
+
+[[menus.main]]
+name = "Portfolio"
+pageRef = "/portfolio"
+weight = 1
+[[menus.main]]
+name = "Blog"
+pageRef = "/blog"
+weight = 2
+[[menus.main]]
+name = "Resume"
+pageRef = "/resume"
+weight = 3
+
+# Post dates and URLs come from the filename: 2026-12-19-some-title.md
+[frontmatter]
+date = [":filename", ":default"]
+
+# Keep the /YYYY/MM/DD/title.html URLs from the old Jekyll site.
+[permalinks.page]
+blog = "/:year/:month/:day/:slug/"
+[uglyURLs]
+blog = true
+
+[outputs]
+home = ["html"]
+section = ["html"]
+
+[markup.goldmark.renderer]
+unsafe = true
+[markup.goldmark.parser]
+wrapStandAloneImageWithinParagraph = false
+[markup.highlight]
+noClasses = false
+
+# Originals stay available at /assets/images/... and /assets/videos/...
+[[module.mounts]]
+source = "assets"
+target = "assets"
+[[module.mounts]]
+source = "static"
+target = "static"
+[[module.mounts]]
+source = "assets/images"
+target = "static/assets/images"
+[[module.mounts]]
+source = "assets/videos"
+target = "static/assets/videos"

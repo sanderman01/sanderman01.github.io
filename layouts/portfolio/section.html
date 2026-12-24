@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="wide">
+  <header class="article-header">
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ .Params.intro }}</p>
+  </header>
+  <div class="cards">
+    {{- range .RegularPages.ByWeight }}
+    {{ partial "game-card.html" . }}
+    {{- end }}
+  </div>
+</div>
+<div class="wide other-projects">
+  <div class="prose">
+    {{ .Content }}
+  </div>
+</div>
+{{ end }}

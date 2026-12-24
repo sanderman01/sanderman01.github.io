@@ -1,0 +1,6 @@
+<a class="card" href="{{ .RelPermalink }}">
+  <span class="card-image">{{ partial "img.html" (dict "src" .Params.image "alt" "" "crop" true "sizes" "(min-width: 60rem) 22rem, (min-width: 38rem) 48vw, 94vw") }}</span>
+  <span class="card-title">{{ .LinkTitle }}</span>
+  <span class="card-text">{{ .Description }}</span>
+  <span class="card-meta">{{ .Params.studio }}</span>
+</a>

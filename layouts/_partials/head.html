@@ -1,0 +1,34 @@
+{{- $title := site.Title -}}
+{{- if not .IsHome }}{{ $title = printf "%s | %s" .Title site.Title }}{{ end -}}
+{{- $description := .Description | default (.Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 160) | default site.Params.description -}}
+{{- $image := partial "page-image.html" . | default site.Params.socialImage -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{ with resources.Get $image -}}
+<meta property="og:image" content="{{ (.Fill "1200x630 jpg q85").Permalink }}">
+<meta name="twitter:card" content="summary_large_image">
+{{ end -}}
+<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+<link rel="preload" as="font" type="font/woff2" href="{{ "fonts/bricolage-grotesque.woff2" | relURL }}" crossorigin>
+{{ with resources.Get "css/main.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ .RelPermalink }}">
+{{ end -}}
+{{ with (site.GetPage "/blog").OutputFormats.Get "rss" -}}
+<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .RelPermalink }}">
+{{ end -}}
+{{/* Set the theme before first paint so the page does not flash. */ -}}
+<script>
+  document.documentElement.dataset.theme = localStorage.getItem("theme") ||
+    (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+</script>
+{{ with resources.Get "js/site.js" | minify | fingerprint -}}
+<script src="{{ .RelPermalink }}" defer></script>
+{{ end -}}

@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="wide">
+  <header class="article-header"><h1>{{ .Title }}</h1></header>
+  {{ range .RegularPages.GroupByDate "2006" }}
+  <section class="year">
+    <h2>{{ .Key }}</h2>
+    <ul class="posts">
+      {{- range .Pages }}
+      {{ partial "post-row.html" (dict "page" . "format" "2 Jan") }}
+      {{- end }}
+    </ul>
+  </section>
+  {{ end }}
+</div>
+{{ end }}

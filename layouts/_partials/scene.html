@@ -1,0 +1,23 @@
+<svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <g class="stars">
+    {{- /* No stars behind the text, where they look like stray punctuation. */ -}}
+    {{- range $i := seq 1 90 }}
+    {{- $x := mod (mul $i 733) 1440 }}{{ $y := mod (mul $i 211) 330 }}
+    {{- if or (gt $x 780) (lt $y 14) }}
+    <circle cx="{{ $x }}" cy="{{ $y }}" r="{{ index (slice 1 1.4 2) (mod $i 3) }}"/>
+    {{- end }}
+    {{- end }}
+  </g>
+  <g class="sun"><circle class="sun-glow" cx="1130" cy="150" r="96"/><circle class="sun-disc" cx="1130" cy="150" r="50"/></g>
+  <g class="moon"><circle class="moon-disc" cx="1130" cy="140" r="40"/><g class="moon-crater"><circle cx="1117" cy="128" r="8"/><circle cx="1143" cy="150" r="11"/><circle cx="1140" cy="120" r="4"/></g></g>
+  <g class="cloud cloud-a"><path d="M900 170h190a24 24 0 0 0 0-48 34 34 0 0 0-48-18 46 46 0 0 0-86 4 32 32 0 0 0-46 22 20 20 0 0 0-10 40z"/></g>
+  <g class="cloud cloud-b"><path d="M1190 262h170a20 20 0 0 0 2-40 30 30 0 0 0-44-14 38 38 0 0 0-70 6 26 26 0 0 0-40 14 17 17 0 0 0-18 34z"/></g>
+  <path class="far" d="M0 470l90-60 80 30 120-90 70 45 70-23 110 80 100-52 120-100 70 50 50-22 110 92 90-48 100-82 80 62 60-22 120 80v230H0z"/>
+  <path class="snow" d="M760 300l70 50-30-4-18 16-25-22-22 12-18-16zM1180 290l58 45-24-5-20 16-22-20-20 14-21-10zM290 350l47 30-25-4-18 12-22-14-22 6z"/>
+  <g class="flight"><g class="bob">{{ partial "airship.html" (dict "class" "airship-hero" "width" 230 "height" 119) }}</g></g>
+  <path class="mid" d="M0 500c160-60 300-48 460-8s260 48 420-6 300-56 560 10v144H0z"/>
+  <path class="near" d="M0 566c220-46 420-26 640-4s460 26 800-28v106H0z"/>
+  <path class="near" d="M0 572h1440v68H0z{{ partial "trees.html" (dict "base" 570 "step" 23 "min" 18 "spread" 26 "seed" 3) }}"/>
+  <path class="front" d="M0 604h1440v36H0z{{ partial "trees.html" (dict "base" 606 "step" 31 "min" 28 "spread" 44 "seed" 8) }}"/>
+  <path class="ground" d="M0 626c300-22 500 10 760-4s440-14 680 6v14H0z"/>
+</svg>

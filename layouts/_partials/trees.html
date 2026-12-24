@@ -1,0 +1,20 @@
+{{- /* A row of pine silhouettes as one path. Args: base (y), step, min, spread (heights), seed. */ -}}
+{{- $a := . -}}
+{{- $d := "" -}}
+{{- range $i := seq 0 (div 1460 .step) -}}
+  {{- $r := mod (add (mul $i 7919) (mul $a.seed 613) (mul $i $i 31)) 97 -}}
+  {{- $h := add $a.min (div (mul $r $a.spread) 97) -}}
+  {{- $x := add (mul $i $a.step) (mod $r 11) -}}
+  {{- $w := add 5 (div $h 5) -}}
+  {{- $top := sub $a.base $h -}}
+  {{- $mid := sub $a.base (div (mul $h 2) 5) -}}
+  {{- $d = printf "%sM%d %dL%d %dL%d %dL%d %dL%d %dL%d %dL%d %dZ" $d
+      (sub $x $w) (add $a.base 4)
+      (sub $x (div $w 3)) $mid
+      (sub $x (div (mul $w 2) 3)) $mid
+      $x $top
+      (add $x (div (mul $w 2) 3)) $mid
+      (add $x (div $w 3)) $mid
+      (add $x $w) (add $a.base 4) -}}
+{{- end -}}
+{{- $d -}}

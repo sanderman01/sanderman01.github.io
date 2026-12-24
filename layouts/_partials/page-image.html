@@ -1,0 +1,8 @@
+{{- /* Returns the assets path of the image that represents a page, or an empty string. */ -}}
+{{- $image := .Params.image | default "" -}}
+{{- if not $image -}}
+  {{- with findRE `/assets/images/[^)"<> ]+` .RawContent 1 -}}
+    {{- $image = strings.TrimPrefix "/assets/" (index . 0) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $image -}}

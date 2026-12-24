@@ -1,0 +1,12 @@
+{{- /* Click-to-load YouTube or Vimeo player. Args: youtube or vimeo (id), title, eager. */ -}}
+{{- $id := .youtube | default .vimeo -}}
+{{- $link := printf "https://www.youtube.com/watch?v=%s" $id -}}
+{{- $embed := printf "https://www.youtube-nocookie.com/embed/%s?autoplay=1" $id -}}
+{{- if .vimeo -}}
+  {{- $link = printf "https://vimeo.com/%s" $id -}}
+  {{- $embed = printf "https://player.vimeo.com/video/%s?autoplay=1&dnt=1" $id -}}
+{{- end -}}
+<a class="video" href="{{ $link }}" data-embed="{{ $embed }}" aria-label="Play video: {{ .title }}">
+  {{ partial "img.html" (dict "src" (printf "images/video/%s.jpg" $id) "alt" "" "crop" true "eager" .eager) }}
+  <svg class="play" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31"/><path d="M26 20l20 12-20 12z"/></svg>
+</a>
