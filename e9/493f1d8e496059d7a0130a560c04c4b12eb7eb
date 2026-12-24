@@ -1,0 +1,93 @@
+layouts/portfolio/section.html
+  s_4775824f840c8e::t_60b23947d5d64a 13
+  s_4775824f840c8e::t_ceae28822ae763 1-12,14-18
+layouts/_partials/head.html
+  s_4775824f840c8e::t_1bc2d3d1232897 1-34
+assets/css/main.css
+  s_4775824f840c8e::t_2af08acba53295 258-260
+  s_4775824f840c8e::t_9ac32042f4c0b8 284
+  s_4775824f840c8e::t_60e1feb3d7ea50 277
+  s_4775824f840c8e::t_2adad21f7a3d66 144
+  s_4775824f840c8e::t_56231297623a52 196-197,199-201
+  s_4775824f840c8e::t_d56bc8d5f61bed 137
+  s_4775824f840c8e::t_339eac6bf3faf4 268
+  s_4775824f840c8e::t_f93143b0c38d6b 198
+  s_4775824f840c8e::t_bd5472d3fd34fb 233
+  s_4775824f840c8e::t_c71177d60dfa6e 108
+  s_4775824f840c8e::t_f5a1ceb765a386 112
+  s_4775824f840c8e::t_0cdf3c8b051566 138
+  s_4775824f840c8e::t_67d2721356d611 156
+  s_4775824f840c8e::t_31366423477705 1-107,109-111,113-136,139-143,145-155,157-195,202-232,234-257,261-267,269-276,278-280,282-283,285-306
+  s_4775824f840c8e::t_717ea04d3dc1e3 281
+layouts/_partials/scene.html
+  s_4775824f840c8e::t_90fea0bdf6e96b 1-2,9-12,14-19,21-23
+  s_4775824f840c8e::t_da29b81d5efb8f 3-8
+  s_4775824f840c8e::t_a83c0b24910da0 20
+  s_4775824f840c8e::t_86eabff9572a65 13
+layouts/_partials/post-row.html
+  s_4775824f840c8e::t_9a45939e418cf8 1
+layouts/resume.html
+  s_4775824f840c8e::t_a94b5ca90f3e39 1-5,7-29
+  s_4775824f840c8e::t_2fbabe44c15d2e 6
+layouts/portfolio/page.html
+  s_4775824f840c8e::t_1cf9622aa5b7e0 1-17
+assets/code/OrbitCamera.cs
+  s_4775824f840c8e::t_8e9007b99a0827 1-137
+static/fonts/OFL.txt
+  s_4775824f840c8e::t_95cc600b71da1b 1-93
+hugo.toml
+  s_4775824f840c8e::t_621a862f84aabd 8
+  s_4775824f840c8e::t_d6a6c1ee7e02ca 1-7,9-73
+layouts/home.html
+  s_4775824f840c8e::t_feae22e9d38a85 1-48
+layouts/_partials/img.html
+  s_4775824f840c8e::t_5bdc420669a6b6 1-29
+layouts/404.html
+  s_4775824f840c8e::t_49237f4686f322 1-9
+layouts/_shortcodes/code.html
+  s_4775824f840c8e::t_d6d8dbeea3f74e 1-7
+assets/js/site.js
+  s_4775824f840c8e::t_fe71ce04fd412b 1-30
+layouts/_partials/airship.html
+  s_4775824f840c8e::t_9c6a033bb8bbe3 1-14
+layouts/_markup/render-image.html
+  s_4775824f840c8e::t_e01be56af3adbf 1-6
+layouts/_partials/header.html
+  s_4775824f840c8e::t_743bb63da91c27 1-16
+layouts/_partials/game-card.html
+  s_4775824f840c8e::t_5758b82e4bb78f 1-6
+layouts/blog/section.html
+  s_4775824f840c8e::t_a7bca0136ff644 1-15
+layouts/baseof.html
+  s_4775824f840c8e::t_e67d1979d1dcc9 1-14
+layouts/_shortcodes/video.html
+  s_4775824f840c8e::t_155742947a2e44 1-2
+layouts/_partials/footer.html
+  s_4775824f840c8e::t_b4e01d222049b4 1-14
+layouts/_partials/video.html
+  s_4775824f840c8e::t_51124079481500 1-12
+layouts/_partials/trees.html
+  s_4775824f840c8e::t_a03c56f8eed47d 1-20
+layouts/_partials/page-image.html
+  s_4775824f840c8e::t_1dd7831cfccc7d 1-8
+static/favicon.svg
+  s_4775824f840c8e::t_7fbc778a220edf 1-8
+layouts/page.html
+  s_4775824f840c8e::t_436ac93e698297 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e9493f1d8e496059d7a0130a560c04c4b12eb7eb",
+  "prompts": {},
+  "sessions": {
+    "s_4775824f840c8e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "908233ed-e6f1-45b4-9171-ff9d1af9af11",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Alexander Verbeek <sanderman@gmail.com>"
+    }
+  }
+}
