@@ -1,0 +1,19 @@
+content/resume.md
+  s_4775824f840c8e::t_aa4379f013c8bf 5,79,81-86,90-94,98-101,105-108,110,112-113,117-118,120,122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "817323400b03d932ce0e7ae1da98981269126760",
+  "prompts": {},
+  "sessions": {
+    "s_4775824f840c8e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "908233ed-e6f1-45b4-9171-ff9d1af9af11",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Alexander Verbeek <sanderman@gmail.com>"
+    }
+  }
+}
