@@ -291,13 +291,14 @@ code, pre { font-family: var(--mono); font-size: 0.9em; }
   .site-header, .site-footer, .pager, .skip, .play { display: none !important; }
   .article, .wide { width: 100%; }
   .article-header, .resume-header { margin-top: 0; }
+  .resume-header { gap: 1rem; }
   .prose > * { max-width: none; }
   h1 { font-size: 20pt; }
   h2 { font-size: 13pt; }
   h3 { font-size: 11pt; }
   h4 { font-size: 10pt; }
   h2, h3, h4 { break-after: avoid; }
-  .lead { font-size: 11pt; }
+  .lead { font-size: 10pt; max-width: none; }
   .resume-header img { width: 30mm; }
   .contact { gap: 0.3rem 1.5rem; margin-top: 1rem; }
   .contact dt { font-size: 8.5pt; }
