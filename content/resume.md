@@ -61,8 +61,13 @@ I like to experiment to learn new techniques, technologies or skills, though fin
 * **Editor tools and procedural generation:** meshes, terrain, fractal noise, splines
 * **Graphics:** shaders, shader graphs, post-processing, ray marching and other rendering techniques
 * **Platform services:** Steam, Xbox, PSN, PlayFab, Twitch
-* **Agentic engineering:** software development with Claude, Hermes and various other LLMs, and with diffusion models
 * **Technical writing:** documentation, code and asset guidelines, proposals
+
+### Agentic Engineering
+
+* **Development with AI agents:** code, assets, tooling and workflows, with Claude, Hermes and various other LLMs
+* **[Topography](https://github.com/sanderman01/topography):** terrain generator for my game, with diffusion models trained on real elevation data
+* **odd-ossicle:** tool that lets AI agents listen to audio clips, to help with work on game audio
 
 ## Employment History
 
@@ -111,4 +116,4 @@ Co-created iO, a physics puzzle platformer for PC, mobile and Ouya, published by
 
 ## Education
 
-Bachelor in ICT (HBO-ICT), with a minor in Game Design and Technology. Fontys University of Applied Sciences, Eindhoven.
+Bachelor in ICT (HBO-ICT), minor in Game Design and Technology. Fontys University of Applied Sciences, Eindhoven.
