@@ -61,6 +61,7 @@ I like to experiment to learn new techniques, technologies or skills, though fin
 * **Editor tools and procedural generation:** meshes, terrain, fractal noise, splines
 * **Graphics:** shaders, shader graphs, post-processing, ray marching and other rendering techniques
 * **Platform services:** Steam, Xbox, PSN, PlayFab, Twitch
+* **Agentic engineering:** software development with Claude, Hermes and various other LLMs, and with diffusion models
 * **Technical writing:** documentation, code and asset guidelines, proposals
 
 ## Employment History
