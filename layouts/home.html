@@ -39,7 +39,7 @@
 <section class="wide">
   <h2>Latest posts</h2>
   <ul class="posts">
-    {{- range first 3 (where $posts "RelPermalink" "!=" $latest.RelPermalink) }}
+    {{- range first 3 $posts }}
     {{ partial "post-row.html" (dict "page" . "format" "2 Jan 2006") }}
     {{- end }}
   </ul>

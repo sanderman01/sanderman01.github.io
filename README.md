@@ -28,7 +28,7 @@ Text in Markdown.
 
 * Put full-size images in `assets/images/`. Smaller versions are made during the build.
 * A video needs a thumbnail at `assets/images/video/VIDEO_ID.jpg`.
-* The newest post tagged `airship game` is linked from the homepage.
+* The newest post tagged `airship game` is linked from the homepage. The image next to it is set in `content/_index.md`.
 
 ## Resume PDF with private details
 
