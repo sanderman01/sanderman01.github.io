@@ -1,0 +1,19 @@
+content/blog/2026-12-25-loading-screen-paintings-for-my-airships-game.md
+  s_6b40b6e23c3814::t_bf18a18f5af5d3 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "542c2ef205f72b34c4fc60552ce889578f4c256b",
+  "prompts": {},
+  "sessions": {
+    "s_6b40b6e23c3814": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62d2a1a1-7f0c-4b99-a55c-0df8b5326229",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Alexander Verbeek <sanderman@gmail.com>"
+    }
+  }
+}
